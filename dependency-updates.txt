@@ -1,16 +1,16 @@
 Checking /home/runner/work/usai-api/usai-api/package.json
 
 Patch   Backwards-compatible bug fixes
- eslint-config-prettier   ^10.1.8  →   ^10.1.9
  eslint-plugin-prettier    ^5.5.5  →    ^5.5.7
  ts-jest                 ^29.4.12  →  ^29.4.15
 
 Minor   Backwards-compatible features
- @typescript-eslint/eslint-plugin  ^8.57.1  →   ^8.74.0
- @typescript-eslint/parser         ^8.57.1  →   ^8.74.0
+ @typescript-eslint/eslint-plugin  ^8.57.1  →   ^8.75.0
+ @typescript-eslint/parser         ^8.57.1  →   ^8.75.0
  eslint                            ^10.0.3  →  ^10.16.0
+ eslint-config-prettier            ^10.1.8  →   ^10.2.0
  jest                              ^30.3.0  →   ^30.5.2
- prettier                           ^3.8.1  →   ^3.10.1
+ prettier                           ^3.8.1  →   ^3.10.2
 
 Major   Potentially breaking API changes
  @types/node  ^25.5.0  →  ^26.6.11

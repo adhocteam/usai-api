@@ -1,14 +1,44 @@
 {
   "auditReportVersion": 2,
-  "vulnerabilities": {},
+  "vulnerabilities": {
+    "minimatch": {
+      "name": "minimatch",
+      "severity": "low",
+      "isDirect": false,
+      "via": [
+        {
+          "source": 1251593,
+          "name": "minimatch",
+          "dependency": "minimatch",
+          "title": "minimatch: Proto Key Bypasses Cache-Key Weighting in minimatch's Shared Matcher Cache",
+          "url": "https://github.com/advisories/GHSA-3924-r96c-gp9w",
+          "severity": "low",
+          "cwe": [
+            "CWE-1321"
+          ],
+          "cvss": {
+            "score": 3.7,
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N"
+          },
+          "range": ">=11.0.6 <=11.0.9"
+        }
+      ],
+      "effects": [],
+      "range": "11.0.6 - 11.0.9",
+      "nodes": [
+        "node_modules/minimatch"
+      ],
+      "fixAvailable": true
+    }
+  },
   "metadata": {
     "vulnerabilities": {
       "info": 0,
-      "low": 0,
+      "low": 1,
       "moderate": 0,
       "high": 0,
       "critical": 0,
-      "total": 0
+      "total": 1
     },
     "dependencies": {
       "prod": 7,
